@@ -1,0 +1,13 @@
+{% extends "produk/base.html" %}
+{% block title %}Form Produk{% endblock %}
+{% block content %}
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Simpan</button>
+</form>
+
+<a href="{% url 'produk_list' %}">← Kembali</a>
+
+{% endblock %}
